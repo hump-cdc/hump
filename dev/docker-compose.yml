@@ -31,7 +31,7 @@ services:
         <<: *pg-command
 
     postgres-16:
-        image: timescale/timescaledb:2.32.0-pg16@sha256:2f87efeaec6fbdd3ba4a6993b921c05d069cd8e980792cb23c7c5f32a6fe68a7
+        image: timescale/timescaledb:2.32.1-pg16@sha256:5d7a2f9d9d593315368338aa6054fda37d7707b4a12a912e30dcb7523385e2b4
         restart: unless-stopped
         environment: *pg-env
         ports:
@@ -42,7 +42,7 @@ services:
         <<: *pg-command
 
     postgres-17:
-        image: timescale/timescaledb:2.32.0-pg17@sha256:6a6b7d7a346d7c6be03a310c240706f3bbc6d7adbdf3fbc07823570b34337f5e
+        image: timescale/timescaledb:2.32.1-pg17@sha256:2f5e6969faa5cd7f4b075d65f124e30dc50d456b7b807e5c1acd9d51ba7df51c
         restart: unless-stopped
         environment: *pg-env
         ports:
@@ -53,7 +53,7 @@ services:
         <<: *pg-command
 
     postgres-18:
-        image: timescale/timescaledb:2.32.0-pg18@sha256:83952d54cfc74d9aebe4aba6ecf2af829c2bcf1f30058dded4c18ab3720a247a
+        image: timescale/timescaledb:2.32.1-pg18@sha256:70e6526ad8e31e3f4833f2c5863b50b92d7a6bee4d432ad1f660e2c6dd956d94
         restart: unless-stopped
         environment: *pg-env
         ports:

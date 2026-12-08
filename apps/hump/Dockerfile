@@ -29,7 +29,7 @@ RUN mkdir -p /src/apps/hump/internal/controller \
     && NODE_ENV=production VERSION=$VERSION bun run build
 
 # hump binary. Cross-compiles on the build platform instead of emulating the target.
-FROM --platform=$BUILDPLATFORM golang:1.27.4@sha256:5e8afd493a7124a8586e134d9b532731161d4b9becf9dee5a5956b107426f93d AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.4@sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5 AS build
 
 ARG TARGETOS TARGETARCH
 

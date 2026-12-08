@@ -36,7 +36,7 @@ jobs:
             # are allowed implicitly, telemetry is disabled instead. On a blocked connection, add
             # the endpoint from the insights link in the log.
             - name: Restrict outbound network traffic of the runner to the allowed endpoints
-              uses: step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a # v2.22.4
+              uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
               with:
                   egress-policy: block
                   allowed-endpoints: >
@@ -64,7 +64,7 @@ jobs:
             # Tool versions come from .prototools and .moon/toolchains.yml.
             - name: Set up proto, moon, Go and Bun
               id: setup
-              uses: moonrepo/setup-toolchain@261c62cb5b0f580c7be7c8cd0f023a2e96756095 # v0.6.4
+              uses: moonrepo/setup-toolchain@966619d7b96f9e64b8b672ae3e1f70dc3aeb6dfc # v0.6.5
               with:
                   auto-install: true
                   auto-setup: true
@@ -310,7 +310,7 @@ jobs:
             # are allowed implicitly, telemetry is disabled instead. On a blocked connection, add
             # the endpoint from the insights link in the log.
             - name: Restrict outbound network traffic of the runner to the allowed endpoints
-              uses: step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a # v2.22.4
+              uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
               with:
                   egress-policy: block
                   allowed-endpoints: >
@@ -338,7 +338,7 @@ jobs:
             # Tool versions come from .prototools and .moon/toolchains.yml.
             - name: Set up proto, moon, Go and Bun
               id: setup
-              uses: moonrepo/setup-toolchain@261c62cb5b0f580c7be7c8cd0f023a2e96756095 # v0.6.4
+              uses: moonrepo/setup-toolchain@966619d7b96f9e64b8b672ae3e1f70dc3aeb6dfc # v0.6.5
               with:
                   auto-install: true
                   auto-setup: true
@@ -593,7 +593,7 @@ jobs:
             # are allowed implicitly, telemetry is disabled instead. On a blocked connection, add
             # the endpoint from the insights link in the log.
             - name: Restrict outbound network traffic of the runner to the allowed endpoints
-              uses: step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a # v2.22.4
+              uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
               with:
                   egress-policy: block
                   allowed-endpoints: >
@@ -621,7 +621,7 @@ jobs:
             # Tool versions come from .prototools and .moon/toolchains.yml.
             - name: Set up proto, moon, Go and Bun
               id: setup
-              uses: moonrepo/setup-toolchain@261c62cb5b0f580c7be7c8cd0f023a2e96756095 # v0.6.4
+              uses: moonrepo/setup-toolchain@966619d7b96f9e64b8b672ae3e1f70dc3aeb6dfc # v0.6.5
               with:
                   auto-install: true
                   auto-setup: true

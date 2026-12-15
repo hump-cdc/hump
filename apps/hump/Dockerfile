@@ -63,7 +63,7 @@ RUN --mount=type=cache,target=/go/pkg/mod \
 
 # Runtime: the static binary only; no shell, runs as nonroot.
 # Digest pushed 2026-10-24: younger than the 7-day minimum age by an explicit exception.
-FROM docker.io/chainguard/static:latest@sha256:fc42af33e643f20d08baf03cddcc1c02ba57052dfb02edb0d79f3fc47bcea8d9
+FROM docker.io/chainguard/static:latest@sha256:9616212efb30553fb3426d2ce6dc82ff0c0199b209052683a76401331b654b80
 
 COPY --from=build /out/hump /usr/bin/hump
 

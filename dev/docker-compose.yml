@@ -167,7 +167,7 @@ services:
 
     # HTTP sink target: /submit1 → 200, /submit2 → 5/95 200/500 after 950ms, logs body, /submit3 → 500
     http-sink:
-        image: openresty/openresty:1.31.8.1-0-alpine@sha256:fec9da11e7a975d67caf66aaf70e9af2a101fdb167e0b60502c94a4e4959b943
+        image: openresty/openresty:1.31.9.1-2-alpine@sha256:604c8c67ac5531f564c4ad282a8c3bb137c5a5ecb6caefb6e4354fae9d96b637
         restart: unless-stopped
         ports:
             - "5050:80"

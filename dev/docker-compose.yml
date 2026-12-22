@@ -107,7 +107,7 @@ services:
 
     # NATS
     nats:
-        image: nats:2.15.3@sha256:4b83414183aa5fb87cd164962c47eaffd214e84668dc4fa4f1d4c44a3e765ee8
+        image: nats:2.15.3@sha256:6d7d130826bfe0aab94096ad635de3475b963b128e0a5788ba84fe9f76c51961
         restart: unless-stopped
         ports:
             - "4222:4222"
@@ -118,7 +118,7 @@ services:
             - nats-data:/data
 
     nats2:
-        image: nats:2.15.3@sha256:4b83414183aa5fb87cd164962c47eaffd214e84668dc4fa4f1d4c44a3e765ee8
+        image: nats:2.15.3@sha256:6d7d130826bfe0aab94096ad635de3475b963b128e0a5788ba84fe9f76c51961
         restart: unless-stopped
         ports:
             - "4223:4222"

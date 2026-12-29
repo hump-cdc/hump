@@ -5,7 +5,7 @@
 # The bun and Go versions must match .moon/toolchains.yml; Dependabot does not update that file.
 
 # hump-tower UI. Runs on the build platform: the output is the same for every target.
-FROM --platform=$BUILDPLATFORM oven/bun:1.4.4@sha256:1d22548f177f4ff38e0c15baa3c2c46c6c2060ba2d1bc573bb4720b407548f1d AS ui
+FROM --platform=$BUILDPLATFORM oven/bun:1.5.0@sha256:01967713f1169462f5d7a800801b3371a1061262bb44b9425a9049cee5d8eed8 AS ui
 
 # A fixed path for the cache mount below.
 ENV BUN_INSTALL_CACHE_DIR=/root/.bun/install/cache
